@@ -1,0 +1,3 @@
+Python is great and Python is easy to learn.
+AI is interesting and Python is useful for AI.
+Learning Python helps build AI applications.
